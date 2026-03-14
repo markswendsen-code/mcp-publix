@@ -1,0 +1,10 @@
+{
+  "name": "@striderlabs/mcp-publix",
+  "version": "1.0.0",
+  "description": "MCP connector for Publix grocery",
+  "main": "dist/index.js",
+  "bin": {"mcp-publix": "dist/index.js"},
+  "scripts": {"build": "esbuild src/index.ts --bundle --platform=node --outfile=dist/index.js --format=cjs"},
+  "dependencies": {"@modelcontextprotocol/sdk": "^1.0.0"},
+  "devDependencies": {"esbuild": "^0.20.0", "typescript": "^5.0.0"}
+}
